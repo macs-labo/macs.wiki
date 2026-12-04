@@ -1,5 +1,5 @@
 # 携帯農薬検索実験室
-Mobile Agricultural Chemicals Search Laboratory
+Mobile Agro-Chemicals Search Laboratory
 
 ## 主旨
 本プロジェクトの関連アプリ（データベース自動更新スクリプト、ACFinderBE 等）及び農薬情報データベース（MacsDB）は、日本の農薬情報を誰もが SQLite 形式で利用できる「公共インフラ」として維持することを目的としています。
