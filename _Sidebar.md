@@ -1,4 +1,4 @@
 * [TOP](Home)
 * [ACFinder BE](ACFinderBE)
-* ACFinder BE Desktop BE/DT 
-* [ACFinder BE Mobile BE/M](ACFinderBE-Mobile)
+* [ACFinder BE Desktop](ACFinderBE-Desktop) 
+* [ACFinder BE Mobile](ACFinderBE-Mobile)
