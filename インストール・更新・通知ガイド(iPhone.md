@@ -10,10 +10,10 @@ ACFinderBE は、ホーム画面に追加してアプリのように使える We
 ## インストール手順
 
 1. **Safari** で次の URL を開きます。
-   `https://macs.xii.jp/acfinder/`
-   `https://macs.vercel.app/acfinder/`
-   `https://macs.kabe.info/acfinder/`
-   `https://noyaku.ebb.jp/acfinder/`
+  * [https://macs.xii.jp/acfinder](https://macs.xii.jp/acfinder/)
+  * [https://macs.vercel.app/acfinder/](https://macs.vercel.app/acfinder/)
+  * [https://macs.kabe.info/acfinder/](https://macs.kabe.info/acfinder/)
+  * [https://noyaku.ebb.jp/acfinder/](https://noyaku.ebb.jp/acfinder/)
 2. 読み込みが終わり、検索画面が表示されるまで待ちます。
 3. **共有ボタン**(四角から上向き矢印が出たマーク)をタップします。
    - 共有ボタンが見えない場合は、アドレスバー付近の **「…」** をタップしてから **「共有」** を選びます。
