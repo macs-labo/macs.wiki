@@ -10,7 +10,7 @@ ACFinderBE は、ホーム画面に追加してアプリのように使える We
 ## インストール手順
 
 1. **Chrome** で次のいずれかの URL を開きます。
-  * `[https://macs.xii.jp/acfinder](https://macs.xii.jp/acfinder)`
+  * [https://macs.xii.jp/acfinder](https://macs.xii.jp/acfinder)
   * `https://macs.vercel.app/acfinder/`
   * `https://macs.kabe.info/acfinder/`
   * `https://noyaku.ebb.jp/acfinder/`
