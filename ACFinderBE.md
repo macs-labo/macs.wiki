@@ -13,5 +13,8 @@ Agricultural Chemicals Finder Browser Edition / Copyright &copy; 2025-2026 TEAM 
 
 ## デスクトップ版とモバイル版
 
+画面の論理幅が1280px 以上の場合は、デスクトップ版(略称 BE/D：タイトルバー ACFinderBE DT と表示)が起動します。
+1280px 未満のデバイスでは Mobile 版(略称 BE/M: タイトルバー ACFinderBE Mobile と表示)が起動します。
+
 * [ACFinderBE Desktop](ACFinderBE-Desktop)
 * [ACFinderBE Mobile](ACFinderBE-Mobile)
