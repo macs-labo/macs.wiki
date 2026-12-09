@@ -3,7 +3,7 @@
 ### [ACFinderBE Desktop](ACFinderBE-Desktop)
 * [作物タブ](BE-Desktop-作物タブ)
 * [病害虫タブ](BE-Desktop-病害虫タブ)
-* [薬剤タブ](BE-Desktop-薬剤タブ薬剤)
+* [薬剤タブ](BE-Desktop-薬剤タブ)
 * [SQLタブ](BE-Desktop-SQLタブ)
 * [防除計画タブ](BE-Desktop-防除計画タブ)
 * [農薬病害虫対応表タブ](BE-Desktop-農薬病害虫対応表タブ)
