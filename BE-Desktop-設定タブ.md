@@ -1,8 +1,5 @@
 # ACFinderBE Desktop「設定」タブ 操作マニュアル
 
-<sub>[作物タブ](BE-Desktop-作物タブ)｜[病害虫タブ](BE-Desktop-病害虫タブ)｜[薬剤タブ](BE-Desktop-薬剤タブ)｜[SQLタブ](BE-Desktop-SQLタブ)｜[防除計画タブ](BE-Desktop-防除計画タブ)｜[農薬病害虫対応表タブ](BE-Desktop-農薬病害虫対応表タブ)｜[農薬作物対応表タブ](BE-Desktop-農薬作物対応表タブ)｜[RAC作用機構タブ](BE-Desktop-RAC作用機構タブ)｜[飼料用稲・籾米タブ](BE-Desktop-飼料用稲・籾米タブ)｜[登録更新履歴タブ](BE-Desktop-登録更新履歴タブ)｜[設定タブ](BE-Desktop-設定タブ)</sub>
-***
-
 画面の配色(テーマ)や、表の表示、保存データなどの動作を設定する画面の使い方を説明します。パソコン向けです。
 対象バージョン: main ブランチ(Release 2026.1208.1605、2026年12月8日時点)
 
@@ -185,4 +182,4 @@
 本サービスの情報は、FAMIC(農林水産消費安全技術センター)の農薬登録情報を加工したものです。利用により生じた損害について、FAMIC および当サイト運営者は責任を負いません。**農薬を使用する前に、必ず製品ラベルの最新の記載を確認してください。**
 
 ***
-<sub>[作物タブ](BE-Desktop-作物タブ)｜[病害虫タブ](BE-Desktop-病害虫タブ)｜[薬剤タブ](BE-Desktop-薬剤タブ)｜[SQLタブ](BE-Desktop-SQLタブ)｜[防除計画タブ](BE-Desktop-防除計画タブ)｜[農薬病害虫対応表タブ](BE-Desktop-農薬病害虫対応表タブ)｜[農薬作物対応表タブ](BE-Desktop-農薬作物対応表タブ)｜[RAC作用機構タブ](BE-Desktop-RAC作用機構タブ)｜[飼料用稲・籾米タブ](BE-Desktop-飼料用稲・籾米タブ)｜[登録更新履歴タブ](BE-Desktop-登録更新履歴タブ)｜[設定タブ](BE-Desktop-設定タブ)</sub>
+<sub>**ACFinderBE Desktop：**[作物タブ](BE-Desktop-作物タブ)｜[病害虫タブ](BE-Desktop-病害虫タブ)｜[薬剤タブ](BE-Desktop-薬剤タブ)｜[SQLタブ](BE-Desktop-SQLタブ)｜[防除計画タブ](BE-Desktop-防除計画タブ)｜[農薬病害虫対応表タブ](BE-Desktop-農薬病害虫対応表タブ)｜[農薬作物対応表タブ](BE-Desktop-農薬作物対応表タブ)｜[RAC作用機構タブ](BE-Desktop-RAC作用機構タブ)｜[飼料用稲・籾米タブ](BE-Desktop-飼料用稲・籾米タブ)｜[登録更新履歴タブ](BE-Desktop-登録更新履歴タブ)｜[設定タブ](BE-Desktop-設定タブ)</sub>
