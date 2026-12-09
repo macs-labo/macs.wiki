@@ -1,8 +1,5 @@
 # ACFinderBE Desktop「農薬作物対応表」タブ 操作マニュアル
 
-<sub>[作物タブ](BE-Desktop-作物タブ)｜[病害虫タブ](BE-Desktop-病害虫タブ)｜[薬剤タブ](BE-Desktop-薬剤タブ)｜[SQLタブ](BE-Desktop-SQLタブ)｜[防除計画タブ](BE-Desktop-防除計画タブ)｜[農薬病害虫対応表タブ](BE-Desktop-農薬病害虫対応表タブ)｜[農薬作物対応表タブ](BE-Desktop-農薬作物対応表タブ)｜[RAC作用機構タブ](BE-Desktop-RAC作用機構タブ)｜[飼料用稲・籾米タブ](BE-Desktop-飼料用稲・籾米タブ)｜[登録更新履歴タブ](BE-Desktop-登録更新履歴タブ)｜[設定タブ](BE-Desktop-設定タブ)</sub>
-***
-
 選んだ複数の作物について、**どの薬剤がどの作物に登録されているかを、1つの表にまとめて**確認する画面の使い方を説明します。パソコン向けです。
 対象バージョン: Release 2026.1209.1821
 
@@ -219,4 +216,4 @@
 | 列が足りない | 横にスクロールします。「非表示列一括再表示」を使います。 |
 
 ***
-<sub>[作物タブ](BE-Desktop-作物タブ)｜[病害虫タブ](BE-Desktop-病害虫タブ)｜[薬剤タブ](BE-Desktop-薬剤タブ)｜[SQLタブ](BE-Desktop-SQLタブ)｜[防除計画タブ](BE-Desktop-防除計画タブ)｜[農薬病害虫対応表タブ](BE-Desktop-農薬病害虫対応表タブ)｜[農薬作物対応表タブ](BE-Desktop-農薬作物対応表タブ)｜[RAC作用機構タブ](BE-Desktop-RAC作用機構タブ)｜[飼料用稲・籾米タブ](BE-Desktop-飼料用稲・籾米タブ)｜[登録更新履歴タブ](BE-Desktop-登録更新履歴タブ)｜[設定タブ](BE-Desktop-設定タブ)</sub>
+<sub>**ACFinderBE Desktop：**[作物タブ](BE-Desktop-作物タブ)｜[病害虫タブ](BE-Desktop-病害虫タブ)｜[薬剤タブ](BE-Desktop-薬剤タブ)｜[SQLタブ](BE-Desktop-SQLタブ)｜[防除計画タブ](BE-Desktop-防除計画タブ)｜[農薬病害虫対応表タブ](BE-Desktop-農薬病害虫対応表タブ)｜[農薬作物対応表タブ](BE-Desktop-農薬作物対応表タブ)｜[RAC作用機構タブ](BE-Desktop-RAC作用機構タブ)｜[飼料用稲・籾米タブ](BE-Desktop-飼料用稲・籾米タブ)｜[登録更新履歴タブ](BE-Desktop-登録更新履歴タブ)｜[設定タブ](BE-Desktop-設定タブ)</sub>
