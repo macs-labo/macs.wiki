@@ -1,10 +1,10 @@
-# ACFinderBE インストール・更新・通知ガイド(iPhone / iOS)
+# ACFinderBE インストール・更新・通知ガイド(iPhone / iPad)
 
 ACFinderBE は、ホーム画面に追加してアプリのように使える Web アプリ(PWA)です。App Store からの入手は不要です。
 
 ## 準備するもの
 
-- iPhone と **Safari**(iOS は最新版を推奨)
+- iPhone または iPad と **Safari**(iOS / iPadOS は最新版を推奨)
 - 通信できる環境(初回はデータベースを読み込むため、Wi-Fi を推奨)
 
 ## インストール手順
