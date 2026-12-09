@@ -1,8 +1,6 @@
-* [TOP](Home)
-* [ACFinderBE](ACFinderBE)
-<details>
-<summary>ACFinderBE Desktop<summary>
-
+### [TOP](Home)
+### [ACFinderBE](ACFinderBE)
+### [ACFinderBE Desktop](ACFinderBE-Desktop)
 * [作物タブ](BE-Desktop-作物タブ)
 * [病害虫タブ](BE-Desktop-病害虫タブ)
 * [薬剤タブ](BE-Desktop-薬剤タブ薬剤)
@@ -14,9 +12,6 @@
 * [飼料用稲・籾米タブ](BE-Desktop-飼料用稲・籾米タブ)
 * [登録更新履歴タブ](BE-Desktop-登録更新履歴タブ)
 * [設定タブ](BE-Desktop-設定タブ)
-
-</details>
-
 ### [ACFinderBE Mobile](ACFinderBE-Mobile)
 * インストール・更新・通知ガイド
 > * [Android](インストール・更新・通知ガイド(Android))
