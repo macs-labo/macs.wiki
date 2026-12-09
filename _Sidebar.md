@@ -13,7 +13,7 @@
 * [登録更新履歴タブ](BE-Desktop-登録更新履歴タブ)
 * [設定タブ](BE-Desktop-設定タブ)
 ### [ACFinderBE Mobile](ACFinderBE-Mobile)
-* インストール・更新・通知ガイド
+* [インストール・更新・通知ガイド](インストール・更新・通知ガイド)
 > * [Android](インストール・更新・通知ガイド(Android))
 > * [iPhone / iPad](インストール・更新・通知ガイド(iOS))
 * [基本操作](BE-Mobile-基本操作)
