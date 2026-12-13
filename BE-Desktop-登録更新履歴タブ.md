@@ -1,3 +1,6 @@
+<sub>**ACFinderBE Desktop：**[作物タブ](BE-Desktop-作物タブ)｜[病害虫タブ](BE-Desktop-病害虫タブ)｜[薬剤タブ](BE-Desktop-薬剤タブ)｜[SQLタブ](BE-Desktop-SQLタブ)｜[防除計画タブ](BE-Desktop-防除計画タブ)｜[農薬病害虫対応表タブ](BE-Desktop-農薬病害虫対応表タブ)｜[農薬作物対応表タブ](BE-Desktop-農薬作物対応表タブ)｜[RAC作用機構タブ](BE-Desktop-RAC作用機構タブ)｜[飼料用稲・籾米タブ](BE-Desktop-飼料用稲・籾米タブ)｜[登録更新履歴タブ](BE-Desktop-登録更新履歴タブ)｜[設定タブ](BE-Desktop-設定タブ)</sub>
+***
+
 # ACFinderBE Desktop「登録更新履歴」タブ 操作マニュアル
 
 FAMIC(農林水産消費安全技術センター)の農薬登録情報・速報で公表された、**登録の更新(新規登録、変更、失効など)の履歴**を、更新日、薬剤名、種類名、作物名から調べる画面の使い方を説明します。パソコン向けです。
