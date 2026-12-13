@@ -1,7 +1,7 @@
-# ACFinderBE インストール・更新・通知ガイド(iPhone / iPad)
-
 <sub>**ACFinderBE Mobile インストールガイド：**[Android](インストール・更新・通知ガイド\(Android\))｜[iPhone \/ iPad](インストール・更新・通知ガイド\(iOS\))</sub>
 ***
+
+# ACFinderBE インストール・更新・通知ガイド(iPhone / iPad)
 
 ACFinderBE は、ホーム画面に追加してアプリのように使える Web アプリ(PWA)です。App Store からの入手は不要です。
 
